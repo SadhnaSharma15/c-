@@ -1,0 +1,28 @@
+Basic (Primitive / Fundamental) Data Types
+
+These are built‑in to the language. The compiler knows about them intrinsically. Examples include:
+integer types: int, short, long, long long
+character types: char, signed char, unsigned char
+floating‑point types: float, double, long double
+boolean: bool
+void (used for “no type” or functions not returning a value)
+some character‑width types: wchar_t, char16_t, char32_t etc. 
+
+
+Derived Data Types
+
+These are built from the basic types (or from other derived types) by composing or referencing them. They are not “new” base primitives, but more complicated types the language provides. Examples:
+Arrays (e.g. int arr[10]) 
+Pointers (e.g. int *p) 
+Functions (types of functions: e.g. return type + parameter types) 
+
+
+User‑Defined Data Types
+
+These are types that a programmer defines (using the language features) beyond the built‑in and derived ones. They allow you to model data in ways most useful to your program. Examples:
+
+struct (structures) 
+class 
+union 
+enum (enumerations) 
+typedef / using type aliases (they don’t create wholly new “behavioral” types necessarily, but they define new names / aliases for types)

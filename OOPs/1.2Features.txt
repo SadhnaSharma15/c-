@@ -1,0 +1,18 @@
+An object is a real-world entity or concept that we can identify and describe. In programming, it is a specific instance of a class.
+Think of it like this:
+Class = Blueprint (e.g., blueprint of a car)
+Object = Real car built from that blueprint (e.g., your red Honda City)
+An object has properties (features/attributes) and behaviors (functions/methods).
+
+
+Features of an Object
+Objects have two main features:
+Attributes / Properties (State)
+These are characteristics of the object.
+They define what the object is.
+Example: color, model, speed of a car.
+
+Methods / Behaviors (Functionality)
+These are actions that the object can perform.
+They define what the object does.
+Example: start(), stop(), accelerate() for a car.

@@ -1,0 +1,28 @@
+Keywords / Reserved Words
+These are words reserved by the language, having special meaning. You cannot use them for variable names, function names, etc.
+Examples: int, double, class, if, else, return, for, while, etc. 
+
+Identifiers
+Names given to entities in the program: variables, functions, classes, etc. They follow rules: begin with a letter or underscore, can include letters, digits, underscores; case sensitive. 
+
+
+Constants / Literals
+These are fixed values (that do not change) in the code. Examples include numeric literals (123, 3.14), character literals ('a'), boolean literals (true, false), string literals ("Hello") etc. 
+
+
+Operators
+Symbols that perform operations on operands. Many kinds exist:
+
+Arithmetic (+, ‑, *, /, %) 
+Relational / comparison (==, !=, <, >, <=, >=) 
+Logical (&&, ||, !) 
+Assignment (=, +=, -=, etc.) 
+Bitwise, etc. 
+
+
+Punctuators / Separators / Special Symbols
+These are symbols used for the structure of the program: braces {}, parentheses (), commas ,, semicolons ;, periods ., brackets [] etc. They help the compiler parse syntax. 
+
+
+Strings (or string literals)
+Though string literals are also a kind of constant, many descriptions list them separately because of how they are handled by the compiler. For example "Hello, world!" is one token. 

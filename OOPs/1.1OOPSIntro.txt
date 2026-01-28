@@ -1,0 +1,22 @@
+Use Structured Programming when:
+The program is small and simple.
+There aren’t many different entities or parts interacting.
+You want code that runs fast and is easy to understand for small tasks.
+
+Use OOP when:
+Building larger programs.
+You need to model real-world items (like files, users, windows, etc.).
+Expect future growth or new features (e.g. multiple document tabs, formatting, plugins).
+You want code reuse, better maintainability, cleaner separation of parts.
+
+
+NEED OF OOPs...
+
+i)Keeps things organized
+ii)Makes reuse of code easier
+iii)Simplifies maintenance and updates
+iv)Helps you model real-world things
+v)Allows building bigger, more complex software
+vi)Improves safety / protects data
+vii)Flexible behavior
+Because of features like polymorphism and inheritance, objects can behave differently depending on context. You can have general code that works with many types of objects, but each object can do its specialized action. This flexibility helps for projects where requirements may change

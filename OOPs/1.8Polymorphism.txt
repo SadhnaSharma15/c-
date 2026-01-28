@@ -1,0 +1,9 @@
+Polymorphism in C++
+Polymorphism means "many forms".In C++ it lets you use the same name(function, operator, template,etc.) to operate on different types or to get different behavior depending on the actual object type at runtime.
+Types of Polymorphism:
+1.Compile-time (static) polymorphism
+Achieved with function overloading, operator overloading, and templates.
+Which function gets called is decided at compile time.
+
+2.Run-time (dynamic)polymorphism
+Achieved with class hierarchies using virtual functions.

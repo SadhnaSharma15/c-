@@ -1,0 +1,46 @@
+1.Write a C++ program that asks the user to enter an integer.
+If the number is positive, print: “The number is positive.”
+If the number is zero, print: “The number is zero.”
+Otherwise, print: “The number is negative.”
+
+
+2.Write a program that asks the user to enter three integers: a, b, and c.
+Use nested if statements (or if‐else if ladder) to determine and print which one is the largest among the three.
+
+
+3.Write a program that asks the user to enter an integer, and checks whether that integer is even or odd using an if statement.
+If even: print “X is even.”
+If odd: print “X is odd.”
+
+
+4.Ask the user to enter an integer representing a month (1-12). Use a switch to print the corresponding season:
+12, 1, 2 → “Winter”
+3, 4, 5 → “Spring”
+6, 7, 8 → “Summer”
+9, 10, 11 → “Autumn”
+If not 1-12: print “Invalid month”.
+
+
+5.Ask for a user’s salary (float or integer).
+If salary < 10000: print “Low income”.
+If salary >= 10000 and < 50000: print “Middle income”.
+If salary >= 50000: print “High income”.
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+    cout << "Enter three integers: ";
+    cin >> a >> b >> c;
+
+    if (a >= b && a >= c)
+        cout << a << " is the largest.";
+    else if (b >= a && b >= c)
+        cout << b << " is the largest.";
+    else
+        cout << c << " is the largest.";
+
+    return 0;
+}
